@@ -1,0 +1,5 @@
+index=main EventCode=4625 
+| eval Target_User=mvindex(Account_Name, 1) 
+| bucket _time span=5m 
+| stats count as Failed_Attempts, values(Source_Network_Address) as Source_IP by _time, Target_User 
+| where Failed_Attempts >= 5
