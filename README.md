@@ -23,16 +23,20 @@ index=main EventCode=4625
 ## Proof of Execution
 
 ### 1. Windows Security Log Ingestion (`EventCode=4625`)
-![Raw Events Search](https://github.com/aryan20151/Splunk-BruteForce-Detection-Lab/blob/main/screenshots/01-raw-events-search.png?raw=true)
+<img width="1911" height="912" alt="01-raw-events-search" src="https://github.com/user-attachments/assets/36e43e13-94cf-45f4-b2f9-a9854d46ed36" />
+
 
 ### 2. Failed vs. Successful Logon Timeline (`4625` & `4624`)
-![Timeline Analysis](https://github.com/aryan20151/Splunk-BruteForce-Detection-Lab/blob/main/screenshots/02-timeline-analysis.png?raw=true)
+<img width="1775" height="817" alt="02-timeline-analysis" src="https://github.com/user-attachments/assets/4a130ac1-a7bd-4ddf-8283-c4b4aa413b09" />
+
 
 ### 3. Scheduled Cron Alert Configuration
-![Alert Configuration](https://github.com/aryan20151/Splunk-BruteForce-Detection-Lab/blob/main/screenshots/03-alert-config.png?raw=true)
+<img width="1367" height="182" alt="03-alert-config" src="https://github.com/user-attachments/assets/f17e3673-52ba-4b6e-a18e-1980c4d610df" />
+
 
 ### 4. Live Triggered Alerts Queue (`High` Severity)
-![Triggered Alerts Queue](https://github.com/aryan20151/Splunk-BruteForce-Detection-Lab/blob/main/screenshots/04-triggered-alerts-queue.png?raw=true)
+<img width="1917" height="215" alt="04-triggered-alerts-queue" src="https://github.com/user-attachments/assets/ecafed76-3452-4e86-be4d-852b8b401b33" />
+
 
 ### 5. Triggered Alert Evidence Table
-![Triggered Alert Evidence](https://github.com/aryan20151/Splunk-BruteForce-Detection-Lab/blob/main/screenshots/05-triggered-alert-evidence.png?raw=true)
+<img width="1917" height="742" alt="05-triggered-alert-evidence" src="https://github.com/user-attachments/assets/d8032175-0322-4bc3-855e-fddc93ca884f" />
